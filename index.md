@@ -8,4 +8,4 @@ layout: homepage
 
 Welcome to my personal website.
 
-![Murat Can Özay](/eski-site-fotograf.jpg)
+
