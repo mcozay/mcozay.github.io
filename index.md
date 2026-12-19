@@ -4,7 +4,10 @@ layout: homepage
 
 ## About
 
-I am a master's student in mathematics at Galatasaray University. I graduated from Yıldız Technical University with an undergraduate degree in mathematics in July 2026.
+# Babaya kocaman selam
+{: style="color: red; font-size: 3rem;"}
+
+
 
 ## Research interests
 
